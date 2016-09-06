@@ -19,7 +19,7 @@ It also consists of 2 factory methods.
 2. Openweather Factory - Used to perform Ajax calls using OpenWeather API.
 
 The Controllers and Factories Used can be found in this image:
-> Insert hirarchy image.
+> Insert Hirarchy Image
 
 ### Tools or Technologies Used :
 + HTML/CSS
