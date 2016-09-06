@@ -19,7 +19,8 @@ It also consists of 2 factory methods.
 2. Openweather Factory - Used to perform Ajax calls using OpenWeather API.
 
 The Controllers and Factories Used can be found in this image:
-> Insert Hirarchy Image
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Hirarchy.JPG)
 
 ### Tools or Technologies Used :
 + HTML/CSS
@@ -29,17 +30,17 @@ The Controllers and Factories Used can be found in this image:
 
 ###Code Explanation
 
-> Insert Maps Factory Image
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/MapsFactory.JPG)
 
 The above code is used to make the call to Google driving service to request for a direction from source to destination.
 Once we receive the response for the request it is wired to a call back function which would set the directions on the map.
 
-> Insert Weather 1 Image
-> Insert Weather 2 Image
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Weather1.JPG)
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Weather2.JPG)
 
 The above code is used to perform the Ajax call to Openweather web service API. Once we receive the JSON response from the factory method,the JSON is deserialized and the temperature and other values are dynamically assigned to DOM objects.
 
-> Insert Autocomplete Image
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/AutoComplete.JPG)
 
 The above code is used to Auto Complete the Source and Destination Address. 
 This functionality is achieved by binding the text inputs with results of Google Auto Complete service. 
