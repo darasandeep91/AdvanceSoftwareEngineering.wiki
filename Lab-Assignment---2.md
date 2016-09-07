@@ -31,21 +31,23 @@ The Controllers and Factories Used can be found in this image:
 ###Code Explanation
 
 **AJAX Call to Google Service**
-![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/MapsFactory.JPG)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/GoogleMaps.jpg)
 
 The above code is used to make the call to Google driving service to request for a direction from source to destination.
 Once we receive the response for the request it is wired to a call back function which would set the directions on the map.
 
 **AJAX Call to Open Weather Service and Binding results to UI Elements**
 
-![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Weather1.JPG)
-![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Weather2.JPG)
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Weather1.jpg)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Weather2.jpg)
 
 The above code is used to perform the Ajax call to Openweather web service API. Once we receive the JSON response from the factory method,the JSON is deserialized and the temperature and other values are dynamically assigned to DOM objects.
 
 **AJAX Call to Google Auto Complete Service**
 
-![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/AutoComplete.JPG)
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/AutoComplete.jpg)
 
 The above code is used to Auto Complete the Source and Destination Address. 
 This functionality is achieved by binding the text inputs with results of Google Auto Complete service. 
