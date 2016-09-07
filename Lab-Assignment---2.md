@@ -81,3 +81,9 @@ This functionality is achieved by binding the text inputs with results of Google
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Home2.jpg)
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Home1.JPG)
+
+### JS Lint Report
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Jslint1.jpg)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Jslint2.jpg)
