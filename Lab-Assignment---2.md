@@ -45,6 +45,16 @@ The above code is used to perform the Ajax call to Openweather web service API. 
 The above code is used to Auto Complete the Source and Destination Address. 
 This functionality is achieved by binding the text inputs with results of Google Auto Complete service. 
 
+###Wire Frames
 
+**Login page wire frame**
 
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/LoginWire.jpg)
 
+**Register page wire frame**
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Register.jpg)
+
+**Home page wire frame**
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/HomeScreen.jpg)
