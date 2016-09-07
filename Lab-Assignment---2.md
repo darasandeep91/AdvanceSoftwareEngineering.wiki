@@ -58,3 +58,19 @@ This functionality is achieved by binding the text inputs with results of Google
 **Home page wire frame**
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/HomeScreen.jpg)
+
+###Application Screen shots
+
+**Login page**
+
+![]( https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/login.jpg)
+
+**Register page**
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Register1.jpg)
+
+**Home Page**
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Home2.jpg)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-2/Screenshots/Home1.JPG)
