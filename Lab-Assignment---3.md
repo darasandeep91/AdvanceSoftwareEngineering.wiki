@@ -29,3 +29,14 @@ The Controllers and Factories Used can be found in this image:
 + AngularJS
 + JSLint
 + Brackets
+
+###Code Explanation
+
+**Connecting to Twitter**
+
+> Insert TwitterOauth Image
+
+The above code is used to perform these following operations
+
+* Gain access token to act on behalf of user account
+* Authorize the HTTP requests to send to Twitter’s API
