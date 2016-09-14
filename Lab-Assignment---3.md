@@ -22,7 +22,7 @@ It also consists of 2 factory methods.
 
 The Controllers and Factories Used can be found in this image:
 
-> Insert Hierarchy Diagram. 
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Hirarchy.png)
 
 ### Tools or Technologies Used :
 + HTML/CSS
@@ -34,7 +34,7 @@ The Controllers and Factories Used can be found in this image:
 
 **Connecting to Twitter**
 
-> Insert TwitterOauth Image
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/TwitterOauth.png)
 
 The above code is used to perform these following operations
 
@@ -45,12 +45,11 @@ ConnectTwitter() is used to connect to the twitter application. OAuth.popup() is
 
 **Get Tweets from Twitter**
 
-> Insert get Tweets Code image
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/GetTweetsCode.png)
 
 The above is used to asynchronously download the tweets from twitter about the celebrities. 20 Tweets about the celebrities are downloaded and displayed to the user. Combination of both recent and popular tweets about the celebrities are displayed to the user.
 
 **Classify people in Image**
 
-> Insert code for detect image
-
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/DetectImage.png)
 The above code is used to detect the people in the image. An ajax call is made to IBM Watson visual recognition service to achieve the functionality. The returned JSON result is parsed and displayed to the user.
