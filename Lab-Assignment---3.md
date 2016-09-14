@@ -74,7 +74,7 @@ After giving the image URI as a input and upon clicking classify button People i
 
 **Tweets about the People Identified**
 
-![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Obama_Tweets.png)
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/ObamaTweets.png)
 
 **Few more screen shots**
 
