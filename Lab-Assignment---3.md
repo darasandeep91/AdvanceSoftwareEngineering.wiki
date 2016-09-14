@@ -53,3 +53,25 @@ The above is used to asynchronously download the tweets from twitter about the c
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/DetectImage.png)
 The above code is used to detect the people in the image. An ajax call is made to IBM Watson visual recognition service to achieve the functionality. The returned JSON result is parsed and displayed to the user.
+
+###Application Screenshots
+
+**Twitter Login**
+
+> Insert Login Images
+
+**Image Input**
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Obama.png)
+
+After giving the image URI as a input and upon clicking classify button People in the image will be identified and tweets about them will be downloaded and displayed to user.
+
+**Data about the People Identified**
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Obama_Data.png)
+
+**Tweets about the People Identified**
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Obama_Tweets.png)
+
+
