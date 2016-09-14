@@ -58,7 +58,9 @@ The above code is used to detect the people in the image. An ajax call is made t
 
 **Twitter Login**
 
-> Insert Login Images
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/HomeScreen.png)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/TwitterPop.png)
 
 **Image Input**
 
