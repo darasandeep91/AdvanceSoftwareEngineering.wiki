@@ -76,4 +76,12 @@ After giving the image URI as a input and upon clicking classify button People i
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Obama_Tweets.png)
 
+**Few more screen shots**
 
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Friends.png)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Identify.png)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Classify.png)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-3/Screenshots/Tweets.png)
