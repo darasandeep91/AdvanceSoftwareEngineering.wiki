@@ -9,7 +9,7 @@
 
 ###Overview :
 
-Developed a Android application which is used to search for the movies. User can search for the movie by any name and also by date, the related movies are presented to the user in a grid view along with the movie poster. 
+Developed a Android application which is used to search for the movies. User can search for the movie by any name along with the release date, the related movies are presented to the user in a grid view along with the movie poster. 
 
 Designed consists of 2 view's. 
 
