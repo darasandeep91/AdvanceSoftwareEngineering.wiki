@@ -41,6 +41,6 @@ Designed consists of 2 view's.
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-4/Screen%20Shots/Screenshot_2016-09-19-01-13-55.png)
 
-![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-4/Screen%20Shots/Screenshot_2016-09-19-01-14-27.png)
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-4/Screen%20Shots/Screenshot_2016-09-19-01-14-27%20(1).png)
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-4/Screen%20Shots/Screenshot_2016-09-19-01-28-03.png)
