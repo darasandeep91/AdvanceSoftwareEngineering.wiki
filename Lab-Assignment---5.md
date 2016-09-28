@@ -62,7 +62,7 @@ One of module of our project is a recipe search which would facilitate users to 
 
 ### Wire Frames 
  
-![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/wire1.png)
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/Wire1.jpg)
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/wire3.png)
 
