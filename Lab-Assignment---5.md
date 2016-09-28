@@ -61,4 +61,17 @@ User Can delete his details in **MongoDB** database
 One of module of our project is a recipe search which would facilitate users to search for recipes and visualize the way to prepare the recipe 
 
 ### Wire Frames 
+ 
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/wire1.png)
 
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/wire3.png)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/wire4.png)
+
+###Application Screenshots
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/Login.png)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/SearchRecpie.png)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/Recpie%20Details.png)
