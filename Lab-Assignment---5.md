@@ -7,7 +7,9 @@
 * Mobile Application 
 * Test cases
 
-## Programming Approach
+##Question 1 and 2 
+
+### Programming Approach
 
 ###Overview :
 
@@ -15,8 +17,6 @@
 * It allows user to update his credentials and also delete it from **MongoDB**
 * Once as user logs in Home page will offer 2 functionalities he can check for weather and also near by restaurants.
 * user **Open weather API** and **Four Square API**.
-
-###Application Screenshots for question 1 and 2 
 
 **Login Page**
 
@@ -56,6 +56,9 @@ User Can delete his details in **MongoDB** database
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/13.JPG)
 
+##Question 3 and 4
 
+One of module of our project is a recipe search which would facilitate users to search for recipes and visualize the way to prepare the recipe 
 
- 
+### Wire Frames 
+
