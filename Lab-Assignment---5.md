@@ -75,3 +75,11 @@ One of module of our project is a recipe search which would facilitate users to 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/SearchRecpie.png)
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/Recpie%20Details.png)
+
+### Test cases
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/Test1.JPG)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/Test2.JPG)
+
+![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-5/Screen%20shots/Test3.JPG)
