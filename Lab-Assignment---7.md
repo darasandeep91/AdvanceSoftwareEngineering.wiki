@@ -24,11 +24,11 @@
 
 **Y slow Analysis**
 
-Initializing **Y slow** Analysis 
+**Initializing Y slow Analysis**
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-7/screen%20shots/scrn3.PNG)
 
-Results for **Y slow** Analysis
+**Results for Y slow Analysis**
 
 ![](https://github.com/darasandeep91/AdvanceSoftwareEngineering/blob/master/Lab-7/screen%20shots/scrn4.PNG)
 
