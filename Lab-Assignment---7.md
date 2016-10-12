@@ -8,11 +8,13 @@
 
 ### Programming Approach
 
-###Overview :
+###Overview 
 
 * Used a plugin which is used to get the location of the user and with the help of location co ordinates we can point the user location on the map.
 
 * Performed the Y slow analysis on the html and obtained a Grade B
+
+###Application Screenshots :
 
 **Home Page with cordova plugins**
 
