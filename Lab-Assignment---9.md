@@ -13,4 +13,4 @@ Created a web service which will fetch the details of the Recipe. It will give t
 
 ###Overview 
 
-* Used [Ingredients Link](https://nutritionix-api.p.mashape.com/v1_1/search/{phrase}) , 
+* Used [Ingredients Link](https://api.nutritionix.com/v1_1/search/'olive?results=0%3A5&cal_min=0&cal_max=50000&fields=item_name%2Cbrand_name%2Citem_id%2Cbrand_id&appId=57c8fbd3&appKey=f06cab2acb1fc95e3b46dbb5239b34ac) , 
