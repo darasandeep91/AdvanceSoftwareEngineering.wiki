@@ -13,4 +13,4 @@ Created a web service which will fetch the details of the Recipe. It will give t
 
 ###Overview 
 
-* Used , 
+* Used [Ingredients Link](https://nutritionix-api.p.mashape.com/v1_1/search/{phrase}) , 
