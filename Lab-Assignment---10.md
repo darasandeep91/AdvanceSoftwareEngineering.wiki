@@ -13,6 +13,9 @@
 
 Created a web application to perform CRUD operation in MongoDB
 
+###Amazon URI
+http://sample-env.8d5d8sbae2.us-west-2.elasticbeanstalk.com/main.html#/
+
 ###Overview 
 
 Created a Angular Application following Image will describe the controllers and services used. 
